@@ -1,0 +1,16 @@
+{
+  "title": "월간 운영 대시보드",
+  "kpis": [
+    "month_end_retained_customers",
+    "monthly_billing_total",
+    "revenue_per_customer",
+    "active_customer_rate",
+    "support_satisfaction_rate"
+  ],
+  "charts": [
+    { "title": "① 고객 흐름", "metrics": ["month_end_retained_customers", "new_customers"] },
+    { "title": "② 매출", "metrics": ["monthly_billing_total", "revenue_per_customer"] },
+    { "title": "③ 활성 고객 비율", "metrics": ["active_customer_rate"] },
+    { "title": "④ 상담 만족도", "metrics": ["support_satisfaction_rate"] }
+  ]
+}
